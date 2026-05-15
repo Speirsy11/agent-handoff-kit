@@ -1,75 +1,57 @@
-# Agent Handoff Kit
+# HandoffKit
 
-A local-first template for coordinating coding-agent work without losing context, tests, guardrails, or reviewer evidence.
+**HandoffKit helps coding agents pass work to humans or other agents without losing context.**
 
-This repository is a **local starter artifact only**. It is not published, not pushed, not a SaaS product, and not permission to access private repos, credentials, customer data, CI systems, or deployment environments.
+It creates a small handoff packet: task, current state, evidence, review checklist, blockers, and approval gates.
 
-## Why this exists
+## Who it is for
 
-Multi-agent coding workflows can move fast, but handoffs often fail because task context, current state, test evidence, and stop conditions are scattered across chat history. This kit turns a coding-agent handoff into a small file bundle that a human or next agent can review.
+Developers and teams using AI coding agents, background agents, or long-running assistant sessions where work often gets paused, resumed, or reviewed later.
 
-## Included files
+## How to use it
 
-- `templates/TASK.md` — task brief template with scope, guardrails, and definition of done.
-- `templates/STATE.md` — current state and handoff notes template.
-- `templates/EVIDENCE.md` — verification and review evidence template.
-- `templates/REVIEW-CHECKLIST.md` — final reviewer checklist.
-- `templates/HANDOFF-BUNDLE.md` — one-file reviewer-ready handoff packet.
-- `samples/fictional-agent-handoff.md` — fictional sample handoff for a toy bugfix.
-- `samples/fictional-blocked-handoff.md` — fictional blocked handoff showing approval limits and skipped verification.
-- `docs/service-note.md` — local product/service positioning note for later validation.
-- `docs/offer-snapshot.md` — compact local positioning draft for possible later offer shapes.
-- `docs/review-packet.md` — local review packet with go/no-go criteria and approval-gated next steps.
-- `docs/externalization-preflight.md` — local preflight for private backup, public-safe prep, or approved local-repo testing.
-- `docs/public-repo-metadata-draft.md` — draft public-safe description, topics, claims, and approval wording.
-- `docs/local-demo-script.md` — fictional 5-minute reviewer demo with dry-run initializer and blocked-case review.
-- `docs/adoption-readiness-checklist.md` — local checklist for deciding whether the templates fit a team before any real-repo trial.
-- `docs/review-worksheet.md` — package-level scorecard before any approval-gated next step.
-- `scripts/validate.js` — validates required files and handoff guardrail phrases.
-- `scripts/init-handoff.js` — dry-run/default-safe initializer for copying templates into a local target folder.
-- `scripts/demo-fixture.js` — temporary fictional fixture generator that verifies copied templates and cleans up by default.
-
-## Handoff flow
-
-1. Write the task in `TASK.md` before starting.
-2. Keep `STATE.md` updated whenever ownership changes.
-3. Record tests, commands, screenshots, diffs, and blockers in `EVIDENCE.md`.
-4. Package the final state in `HANDOFF-BUNDLE.md`.
-5. Use `REVIEW-CHECKLIST.md` before claiming completion.
-6. Run `npm run check` before handing off.
-
-## Local initializer
-
-Preview template creation without writing files:
+Preview the handoff files:
 
 ```bash
 node scripts/init-handoff.js --target ./handoff-demo
 ```
 
-Create files only after reviewing the target path:
+Create them:
 
 ```bash
 node scripts/init-handoff.js --target ./handoff-demo --write
 ```
 
-The initializer refuses unsafe targets such as root, home, this repository root, `.git` paths, hidden directories, and existing handoff files unless `--force` is supplied. It does not inspect repositories, run git commands, push, publish, deploy, or contact anyone.
+Then fill in:
 
-Generate and clean up a temporary fictional fixture:
+- `TASK.md` — what the agent was asked to do
+- `STATE.md` — current status and next step
+- `EVIDENCE.md` — tests, commands, diffs, screenshots, and gaps
+- `REVIEW-CHECKLIST.md` — reviewer safety/quality checklist
+- `HANDOFF-BUNDLE.md` — one-file summary for the next human/agent
+
+Run checks:
 
 ```bash
+npm run check
 npm run demo:fixture
 ```
 
-The fixture script writes only under the OS temp directory, verifies expected handoff files, and removes the folder by default. Use `-- --keep` only if you intentionally want to inspect the temporary files.
+## What problem it solves
 
-## Guardrails
+Agent work often ends with “done” but no clear answer to:
 
-- Do not include secrets, tokens, credentials, private customer data, production URLs, or account IDs in handoff files.
-- Do not deploy, publish, push, spend, contact users, or change credentials from a handoff without explicit approval.
-- Mark blockers clearly instead of hiding uncertainty.
-- Prefer small, reviewable diffs and concrete verification evidence.
-- Treat AI output as draft work until reviewed by a human.
+- What changed?
+- What was tested?
+- What is still risky?
+- What is blocked?
+- What needs explicit approval?
+- Can the next person continue without reading the whole chat?
 
-## Later revenue shape
+HandoffKit makes those answers explicit.
 
-After local review, this could become a small developer template, CLI, or paid engineering-workflow review offer for teams adopting AI coding agents. Any public repo, package publish, outreach, payment setup, or use on a real private codebase requires Charlie's explicit approval first.
+## Safety rule
+
+Do not include secrets, private customer data, production URLs, credentials, or account IDs in handoff files. No private repo inspection without approval. Treat AI output as draft work until reviewed by a human.
+
+This is a local starter artifact only. External use, publishing, pushing, outreach, or using it on a real private repo requires explicit approval.
