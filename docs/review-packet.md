@@ -25,7 +25,8 @@ Current status:
 7. Read `docs/externalization-preflight.md` before any backup, public-safe prep, or real-repo test.
 8. Read `docs/public-repo-metadata-draft.md` only as draft public-safe positioning, not publication approval.
 9. Preview the initializer with `node scripts/init-handoff.js --target ./handoff-demo` and confirm it writes nothing by default.
-10. Run `npm run check`.
+10. Walk through `docs/local-demo-script.md` as a fictional 5-minute reviewer demo.
+11. Run `npm run check`.
 
 ## Go / no-go criteria
 
@@ -52,4 +53,4 @@ Choose exactly one later, if this keeps looking promising:
 3. Approve private backup only, with no public release or outreach.
 4. Approve testing the templates on one of Charlie's local repos only, without push/deploy/external action.
 
-Recommended next local step: add a second fictional sample showing a failed/blocked handoff, because failure cases are where review discipline becomes valuable.
+Recommended next local step: add one more fictional adoption-readiness artifact or pause this repo and pivot to another fresh local opportunity if marginal improvements become low-value.

@@ -21,6 +21,7 @@ Multi-agent coding workflows can move fast, but handoffs often fail because task
 - `docs/review-packet.md` — local review packet with go/no-go criteria and approval-gated next steps.
 - `docs/externalization-preflight.md` — local preflight for private backup, public-safe prep, or approved local-repo testing.
 - `docs/public-repo-metadata-draft.md` — draft public-safe description, topics, claims, and approval wording.
+- `docs/local-demo-script.md` — fictional 5-minute reviewer demo with dry-run initializer and blocked-case review.
 - `scripts/validate.js` — validates required files and handoff guardrail phrases.
 - `scripts/init-handoff.js` — dry-run/default-safe initializer for copying templates into a local target folder.
 

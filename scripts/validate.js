@@ -16,6 +16,7 @@ const requiredFiles = [
   'docs/review-packet.md',
   'docs/externalization-preflight.md',
   'docs/public-repo-metadata-draft.md',
+  'docs/local-demo-script.md',
   'scripts/init-handoff.js',
   'package.json',
 ];
@@ -51,6 +52,10 @@ const requiredPhrases = [
   'DRY RUN: no files will be written',
   'Refusing unsafe target',
   'does not inspect repositories',
+  '5-Minute Local Demo Script',
+  'Demo pass criteria',
+  'Demo fail criteria',
+  'DRY RUN: no files will be written',
 ];
 
 let corpus = '';
