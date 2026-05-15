@@ -82,4 +82,4 @@ Block externalization if any are true:
 
 ## Current recommendation
 
-Keep this local. The public-safe metadata draft is now available for review; the next practical local artifact should be a tiny CLI that copies the template bundle into a target folder in dry-run/default-safe mode. Do not create a remote or test on a real repo without approval.
+Keep this local. The public-safe metadata draft and dry-run/default-safe initializer are now available for review. Do not create a remote or test on a real repo without approval.

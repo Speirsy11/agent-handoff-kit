@@ -4,7 +4,8 @@
   "private": true,
   "description": "Local-first templates for coding-agent handoff state, evidence, and review guardrails.",
   "scripts": {
-    "check": "node scripts/validate.js"
+    "check": "node scripts/validate.js",
+    "init:handoff:dry-run": "node scripts/init-handoff.js --target ./handoff-demo"
   },
   "license": "UNLICENSED"
 }

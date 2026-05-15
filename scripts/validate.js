@@ -16,6 +16,7 @@ const requiredFiles = [
   'docs/review-packet.md',
   'docs/externalization-preflight.md',
   'docs/public-repo-metadata-draft.md',
+  'scripts/init-handoff.js',
   'package.json',
 ];
 
@@ -46,6 +47,10 @@ const requiredPhrases = [
   'Suggested public-safe topics',
   'Do not claim',
   'Approval request wording for later',
+  'dry-run/default-safe initializer',
+  'DRY RUN: no files will be written',
+  'Refusing unsafe target',
+  'does not inspect repositories',
 ];
 
 let corpus = '';

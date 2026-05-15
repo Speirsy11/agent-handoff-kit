@@ -22,6 +22,7 @@ Multi-agent coding workflows can move fast, but handoffs often fail because task
 - `docs/externalization-preflight.md` — local preflight for private backup, public-safe prep, or approved local-repo testing.
 - `docs/public-repo-metadata-draft.md` — draft public-safe description, topics, claims, and approval wording.
 - `scripts/validate.js` — validates required files and handoff guardrail phrases.
+- `scripts/init-handoff.js` — dry-run/default-safe initializer for copying templates into a local target folder.
 
 ## Handoff flow
 
@@ -31,6 +32,22 @@ Multi-agent coding workflows can move fast, but handoffs often fail because task
 4. Package the final state in `HANDOFF-BUNDLE.md`.
 5. Use `REVIEW-CHECKLIST.md` before claiming completion.
 6. Run `npm run check` before handing off.
+
+## Local initializer
+
+Preview template creation without writing files:
+
+```bash
+node scripts/init-handoff.js --target ./handoff-demo
+```
+
+Create files only after reviewing the target path:
+
+```bash
+node scripts/init-handoff.js --target ./handoff-demo --write
+```
+
+The initializer refuses unsafe targets such as root, home, this repository root, `.git` paths, hidden directories, and existing handoff files unless `--force` is supplied. It does not inspect repositories, run git commands, push, publish, deploy, or contact anyone.
 
 ## Guardrails
 

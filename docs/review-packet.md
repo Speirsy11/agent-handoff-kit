@@ -24,7 +24,8 @@ Current status:
 6. Read `docs/service-note.md` for possible later validation/offer shape.
 7. Read `docs/externalization-preflight.md` before any backup, public-safe prep, or real-repo test.
 8. Read `docs/public-repo-metadata-draft.md` only as draft public-safe positioning, not publication approval.
-9. Run `npm run check`.
+9. Preview the initializer with `node scripts/init-handoff.js --target ./handoff-demo` and confirm it writes nothing by default.
+10. Run `npm run check`.
 
 ## Go / no-go criteria
 
