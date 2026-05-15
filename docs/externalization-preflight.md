@@ -19,6 +19,7 @@ Use this before any future private backup, public-safe repo prep, or test on a r
 - `README.md` — kit overview, flow, guardrails, and later revenue shape.
 - `docs/review-packet.md` — local review order, go/no-go criteria, and next-step options.
 - `docs/service-note.md` — internal product/service positioning note.
+- `docs/offer-snapshot.md` — local-only positioning and later approval-request draft.
 - `docs/local-demo-script.md` — fictional local reviewer walkthrough with no real repo access.
 - `docs/adoption-readiness-checklist.md` — local team-fit checklist before any real-repo trial.
 - `docs/review-worksheet.md` — package-level scorecard before any approval-gated next step.

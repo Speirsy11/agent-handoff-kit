@@ -18,6 +18,7 @@ Multi-agent coding workflows can move fast, but handoffs often fail because task
 - `samples/fictional-agent-handoff.md` — fictional sample handoff for a toy bugfix.
 - `samples/fictional-blocked-handoff.md` — fictional blocked handoff showing approval limits and skipped verification.
 - `docs/service-note.md` — local product/service positioning note for later validation.
+- `docs/offer-snapshot.md` — compact local positioning draft for possible later offer shapes.
 - `docs/review-packet.md` — local review packet with go/no-go criteria and approval-gated next steps.
 - `docs/externalization-preflight.md` — local preflight for private backup, public-safe prep, or approved local-repo testing.
 - `docs/public-repo-metadata-draft.md` — draft public-safe description, topics, claims, and approval wording.

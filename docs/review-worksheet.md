@@ -62,6 +62,7 @@ Mark `[blocked]` if any are true:
 - `scripts/init-handoff.js`:
 - `scripts/demo-fixture.js`:
 - `docs/adoption-readiness-checklist.md`:
+- `docs/offer-snapshot.md`:
 
 ### Weakest or unclear assets
 
