@@ -1,0 +1,39 @@
+# Agent Handoff Kit
+
+A local-first template for coordinating coding-agent work without losing context, tests, guardrails, or reviewer evidence.
+
+This repository is a **local starter artifact only**. It is not published, not pushed, not a SaaS product, and not permission to access private repos, credentials, customer data, CI systems, or deployment environments.
+
+## Why this exists
+
+Multi-agent coding workflows can move fast, but handoffs often fail because task context, current state, test evidence, and stop conditions are scattered across chat history. This kit turns a coding-agent handoff into a small file bundle that a human or next agent can review.
+
+## Included files
+
+- `templates/TASK.md` — task brief template with scope, guardrails, and definition of done.
+- `templates/STATE.md` — current state and handoff notes template.
+- `templates/EVIDENCE.md` — verification and review evidence template.
+- `templates/REVIEW-CHECKLIST.md` — final reviewer checklist.
+- `samples/fictional-agent-handoff.md` — fictional sample handoff for a toy bugfix.
+- `docs/service-note.md` — local product/service positioning note for later validation.
+- `scripts/validate.js` — validates required files and handoff guardrail phrases.
+
+## Handoff flow
+
+1. Write the task in `TASK.md` before starting.
+2. Keep `STATE.md` updated whenever ownership changes.
+3. Record tests, commands, screenshots, diffs, and blockers in `EVIDENCE.md`.
+4. Use `REVIEW-CHECKLIST.md` before claiming completion.
+5. Run `npm run check` before handing off.
+
+## Guardrails
+
+- Do not include secrets, tokens, credentials, private customer data, production URLs, or account IDs in handoff files.
+- Do not deploy, publish, push, spend, contact users, or change credentials from a handoff without explicit approval.
+- Mark blockers clearly instead of hiding uncertainty.
+- Prefer small, reviewable diffs and concrete verification evidence.
+- Treat AI output as draft work until reviewed by a human.
+
+## Later revenue shape
+
+After local review, this could become a small developer template, CLI, or paid engineering-workflow review offer for teams adopting AI coding agents. Any public repo, package publish, outreach, payment setup, or use on a real private codebase requires Charlie's explicit approval first.

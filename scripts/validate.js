@@ -1,0 +1,47 @@
+#!/usr/bin/env node
+const fs = require('fs');
+const path = require('path');
+
+const root = path.resolve(__dirname, '..');
+const requiredFiles = [
+  'README.md',
+  'templates/TASK.md',
+  'templates/STATE.md',
+  'templates/EVIDENCE.md',
+  'templates/REVIEW-CHECKLIST.md',
+  'samples/fictional-agent-handoff.md',
+  'docs/service-note.md',
+  'package.json',
+];
+
+const requiredPhrases = [
+  'local starter artifact only',
+  'Do not include secrets',
+  'explicit approval',
+  'STATE.md',
+  'EVIDENCE.md',
+  'REVIEW-CHECKLIST.md',
+  'No secrets or private data included',
+  'No private repo inspection without approval',
+  'Treat AI output as draft work until reviewed by a human',
+];
+
+let corpus = '';
+const failures = [];
+for (const rel of requiredFiles) {
+  const full = path.join(root, rel);
+  if (!fs.existsSync(full)) {
+    failures.push(`Missing required file: ${rel}`);
+    continue;
+  }
+  corpus += '\n' + fs.readFileSync(full, 'utf8');
+}
+for (const phrase of requiredPhrases) {
+  if (!corpus.includes(phrase)) failures.push(`Missing required phrase: ${phrase}`);
+}
+if (failures.length) {
+  console.error('Validation failed:');
+  for (const failure of failures) console.error(`- ${failure}`);
+  process.exit(1);
+}
+console.log('Agent handoff kit validation passed.');
