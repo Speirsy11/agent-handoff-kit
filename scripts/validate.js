@@ -18,6 +18,7 @@ const requiredFiles = [
   'docs/public-repo-metadata-draft.md',
   'docs/local-demo-script.md',
   'docs/adoption-readiness-checklist.md',
+  'docs/review-worksheet.md',
   'scripts/init-handoff.js',
   'scripts/demo-fixture.js',
   'package.json',
@@ -66,6 +67,10 @@ const requiredPhrases = [
   'Demo fixture created and verified',
   'Demo fixture cleaned up',
   'temporary fictional handoff folder',
+  'Review Worksheet',
+  'Package readiness score',
+  'This worksheet cannot approve external action or real-repo inspection',
+  'package-level scorecard before any approval-gated next step',
   'DRY RUN: no files will be written',
 ];
 

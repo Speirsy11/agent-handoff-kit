@@ -23,6 +23,7 @@ Multi-agent coding workflows can move fast, but handoffs often fail because task
 - `docs/public-repo-metadata-draft.md` — draft public-safe description, topics, claims, and approval wording.
 - `docs/local-demo-script.md` — fictional 5-minute reviewer demo with dry-run initializer and blocked-case review.
 - `docs/adoption-readiness-checklist.md` — local checklist for deciding whether the templates fit a team before any real-repo trial.
+- `docs/review-worksheet.md` — package-level scorecard before any approval-gated next step.
 - `scripts/validate.js` — validates required files and handoff guardrail phrases.
 - `scripts/init-handoff.js` — dry-run/default-safe initializer for copying templates into a local target folder.
 - `scripts/demo-fixture.js` — temporary fictional fixture generator that verifies copied templates and cleans up by default.
