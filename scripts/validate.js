@@ -9,8 +9,10 @@ const requiredFiles = [
   'templates/STATE.md',
   'templates/EVIDENCE.md',
   'templates/REVIEW-CHECKLIST.md',
+  'templates/HANDOFF-BUNDLE.md',
   'samples/fictional-agent-handoff.md',
   'docs/service-note.md',
+  'docs/review-packet.md',
   'package.json',
 ];
 
@@ -24,6 +26,11 @@ const requiredPhrases = [
   'No secrets or private data included',
   'No private repo inspection without approval',
   'Treat AI output as draft work until reviewed by a human',
+  'Handoff Bundle',
+  'Reviewer decision',
+  'Approval gates',
+  'Go / no-go criteria',
+  'Choose exactly one later',
 ];
 
 let corpus = '';

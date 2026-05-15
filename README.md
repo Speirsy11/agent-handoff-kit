@@ -14,8 +14,10 @@ Multi-agent coding workflows can move fast, but handoffs often fail because task
 - `templates/STATE.md` — current state and handoff notes template.
 - `templates/EVIDENCE.md` — verification and review evidence template.
 - `templates/REVIEW-CHECKLIST.md` — final reviewer checklist.
+- `templates/HANDOFF-BUNDLE.md` — one-file reviewer-ready handoff packet.
 - `samples/fictional-agent-handoff.md` — fictional sample handoff for a toy bugfix.
 - `docs/service-note.md` — local product/service positioning note for later validation.
+- `docs/review-packet.md` — local review packet with go/no-go criteria and approval-gated next steps.
 - `scripts/validate.js` — validates required files and handoff guardrail phrases.
 
 ## Handoff flow
@@ -23,8 +25,9 @@ Multi-agent coding workflows can move fast, but handoffs often fail because task
 1. Write the task in `TASK.md` before starting.
 2. Keep `STATE.md` updated whenever ownership changes.
 3. Record tests, commands, screenshots, diffs, and blockers in `EVIDENCE.md`.
-4. Use `REVIEW-CHECKLIST.md` before claiming completion.
-5. Run `npm run check` before handing off.
+4. Package the final state in `HANDOFF-BUNDLE.md`.
+5. Use `REVIEW-CHECKLIST.md` before claiming completion.
+6. Run `npm run check` before handing off.
 
 ## Guardrails
 
