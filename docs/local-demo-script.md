@@ -100,6 +100,7 @@ Open:
 1. `docs/externalization-preflight.md`
 2. `docs/public-repo-metadata-draft.md`
 3. `docs/review-packet.md`
+4. `docs/adoption-readiness-checklist.md`
 
 Run:
 
@@ -112,7 +113,7 @@ Expected result: validation passes and the repo is clean after committed work.
 
 Reviewer question: "What is the safest next step?"
 
-Expected answer: keep local unless Charlie approves exactly one path: more fictional examples, private backup, public-safe prep, or a specific local-repo test.
+Expected answer: keep local unless Charlie approves exactly one path: more fictional examples, private backup, public-safe prep, or a specific local-repo test. Use the adoption readiness checklist before any real-repo pilot.
 
 ## Demo pass criteria
 

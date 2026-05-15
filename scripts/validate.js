@@ -17,6 +17,7 @@ const requiredFiles = [
   'docs/externalization-preflight.md',
   'docs/public-repo-metadata-draft.md',
   'docs/local-demo-script.md',
+  'docs/adoption-readiness-checklist.md',
   'scripts/init-handoff.js',
   'package.json',
 ];
@@ -55,6 +56,11 @@ const requiredPhrases = [
   '5-Minute Local Demo Script',
   'Demo pass criteria',
   'Demo fail criteria',
+  'Adoption Readiness Checklist',
+  'Fit signals',
+  'Poor-fit signals',
+  'Minimal pilot shape',
+  'Stop criteria',
   'DRY RUN: no files will be written',
 ];
 

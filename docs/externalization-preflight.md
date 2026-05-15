@@ -20,6 +20,7 @@ Use this before any future private backup, public-safe repo prep, or test on a r
 - `docs/review-packet.md` — local review order, go/no-go criteria, and next-step options.
 - `docs/service-note.md` — internal product/service positioning note.
 - `docs/local-demo-script.md` — fictional local reviewer walkthrough with no real repo access.
+- `docs/adoption-readiness-checklist.md` — local team-fit checklist before any real-repo trial.
 
 ### Templates
 
