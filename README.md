@@ -20,6 +20,7 @@ Multi-agent coding workflows can move fast, but handoffs often fail because task
 - `docs/service-note.md` — local product/service positioning note for later validation.
 - `docs/review-packet.md` — local review packet with go/no-go criteria and approval-gated next steps.
 - `docs/externalization-preflight.md` — local preflight for private backup, public-safe prep, or approved local-repo testing.
+- `docs/public-repo-metadata-draft.md` — draft public-safe description, topics, claims, and approval wording.
 - `scripts/validate.js` — validates required files and handoff guardrail phrases.
 
 ## Handoff flow

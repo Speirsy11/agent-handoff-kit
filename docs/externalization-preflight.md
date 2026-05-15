@@ -64,7 +64,7 @@ Requires Charlie approval for repository host, visibility, exact remote URL, and
 
 ### Path C — public-safe repo prep
 
-Local prep can draft public README wording, metadata, license options, and examples. Public push, publishing, package release, GitHub Pages, social posts, and community sharing all require separate explicit approval.
+Local prep can draft public README wording, metadata, license options, and examples. `docs/public-repo-metadata-draft.md` is the current holding document for that wording. Public push, publishing, package release, GitHub Pages, social posts, and community sharing all require separate explicit approval.
 
 ### Path D — test on a real local repo
 
@@ -82,4 +82,4 @@ Block externalization if any are true:
 
 ## Current recommendation
 
-Keep this local and add one more practical artifact before any external step: either a public-safe repo metadata draft or a tiny CLI that copies the template bundle into a target folder. Do not create a remote or test on a real repo without approval.
+Keep this local. The public-safe metadata draft is now available for review; the next practical local artifact should be a tiny CLI that copies the template bundle into a target folder in dry-run/default-safe mode. Do not create a remote or test on a real repo without approval.

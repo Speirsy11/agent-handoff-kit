@@ -15,6 +15,7 @@ const requiredFiles = [
   'docs/service-note.md',
   'docs/review-packet.md',
   'docs/externalization-preflight.md',
+  'docs/public-repo-metadata-draft.md',
   'package.json',
 ];
 
@@ -41,6 +42,10 @@ const requiredPhrases = [
   'Sensitive-data check',
   'Release blockers',
   'Do not create a remote',
+  'Public-Safe Metadata Draft',
+  'Suggested public-safe topics',
+  'Do not claim',
+  'Approval request wording for later',
 ];
 
 let corpus = '';
