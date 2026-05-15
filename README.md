@@ -25,6 +25,7 @@ Multi-agent coding workflows can move fast, but handoffs often fail because task
 - `docs/adoption-readiness-checklist.md` — local checklist for deciding whether the templates fit a team before any real-repo trial.
 - `scripts/validate.js` — validates required files and handoff guardrail phrases.
 - `scripts/init-handoff.js` — dry-run/default-safe initializer for copying templates into a local target folder.
+- `scripts/demo-fixture.js` — temporary fictional fixture generator that verifies copied templates and cleans up by default.
 
 ## Handoff flow
 
@@ -50,6 +51,14 @@ node scripts/init-handoff.js --target ./handoff-demo --write
 ```
 
 The initializer refuses unsafe targets such as root, home, this repository root, `.git` paths, hidden directories, and existing handoff files unless `--force` is supplied. It does not inspect repositories, run git commands, push, publish, deploy, or contact anyone.
+
+Generate and clean up a temporary fictional fixture:
+
+```bash
+npm run demo:fixture
+```
+
+The fixture script writes only under the OS temp directory, verifies expected handoff files, and removes the folder by default. Use `-- --keep` only if you intentionally want to inspect the temporary files.
 
 ## Guardrails
 

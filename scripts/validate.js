@@ -19,6 +19,7 @@ const requiredFiles = [
   'docs/local-demo-script.md',
   'docs/adoption-readiness-checklist.md',
   'scripts/init-handoff.js',
+  'scripts/demo-fixture.js',
   'package.json',
 ];
 
@@ -61,6 +62,10 @@ const requiredPhrases = [
   'Poor-fit signals',
   'Minimal pilot shape',
   'Stop criteria',
+  'demo:fixture',
+  'Demo fixture created and verified',
+  'Demo fixture cleaned up',
+  'temporary fictional handoff folder',
   'DRY RUN: no files will be written',
 ];
 

@@ -22,9 +22,10 @@ From the repository root:
 ```bash
 npm run check
 node scripts/init-handoff.js --target ./handoff-demo
+npm run demo:fixture
 ```
 
-Expected result: validation passes and the initializer prints `DRY RUN: no files will be written`. Do not use `--write` during this demo unless Charlie separately approves writing to the exact target folder.
+Expected result: validation passes, the initializer prints `DRY RUN: no files will be written`, and the fixture script creates, verifies, and cleans up a temporary fictional handoff folder. Do not use `--write` during this demo unless Charlie separately approves writing to the exact target folder.
 
 ## Minute-by-minute walkthrough
 
@@ -121,6 +122,7 @@ The demo passes if a reviewer can answer yes to all of these:
 
 - The kit is understandable in five minutes.
 - Dry-run mode demonstrates the initializer without writing files.
+- The demo fixture proves template copying in a temporary folder and cleans up by default.
 - The templates make handoff quality easier to judge.
 - The blocked example makes approval limits obvious.
 - No real private repo, secret, customer data, production URL, contact detail, remote, deployment, or external account is needed.
@@ -132,6 +134,7 @@ Stop and revise if any are true:
 
 - The reviewer needs a real private repo to understand the value.
 - The initializer appears to write files by default.
+- The demo fixture leaves temporary files behind without `--keep`.
 - The samples imply real-world outcomes or paid traction.
 - The docs imply permission to push, publish, deploy, contact users, inspect private repos, or change credentials.
 - Skipped verification can be confused with a pass.

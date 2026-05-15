@@ -56,6 +56,7 @@ A local/fictional review is promising if:
 
 - the reviewer understands the kit within five minutes;
 - the dry-run initializer is obviously safe by default;
+- the generated demo fixture verifies files and cleans up by default;
 - the completed and blocked samples feel realistic enough to evaluate;
 - skipped verification is never treated as a pass;
 - approval gates are visible before risky actions;
@@ -73,4 +74,4 @@ Stop local adoption work and pivot if:
 
 ## Current recommendation
 
-Keep `agent-handoff-kit` local. It is now strong enough for a fictional/local review packet. The next highest-value move is either a small fixture-based demo folder that is generated and then cleaned up locally, or a pivot to a fresh opportunity so the loop keeps producing separate revenue-ready assets rather than over-polishing one kit.
+Keep `agent-handoff-kit` local. It is now strong enough for a fictional/local review packet. The generated demo fixture is now available. The next highest-value move is probably to pivot to a fresh opportunity so the loop keeps producing separate revenue-ready assets rather than over-polishing one kit.
