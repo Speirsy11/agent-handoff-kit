@@ -22,7 +22,8 @@ Current status:
 4. Read `samples/fictional-agent-handoff.md` to see a toy completed handoff.
 5. Read `samples/fictional-blocked-handoff.md` to see how blockers and skipped verification should be handled.
 6. Read `docs/service-note.md` for possible later validation/offer shape.
-7. Run `npm run check`.
+7. Read `docs/externalization-preflight.md` before any backup, public-safe prep, or real-repo test.
+8. Run `npm run check`.
 
 ## Go / no-go criteria
 

@@ -14,6 +14,7 @@ const requiredFiles = [
   'samples/fictional-blocked-handoff.md',
   'docs/service-note.md',
   'docs/review-packet.md',
+  'docs/externalization-preflight.md',
   'package.json',
 ];
 
@@ -36,6 +37,10 @@ const requiredPhrases = [
   'not run',
   'No approval for production config',
   'Skipped verification is explained',
+  'Externalization Preflight',
+  'Sensitive-data check',
+  'Release blockers',
+  'Do not create a remote',
 ];
 
 let corpus = '';
