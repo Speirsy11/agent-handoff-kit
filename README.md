@@ -16,6 +16,7 @@ Multi-agent coding workflows can move fast, but handoffs often fail because task
 - `templates/REVIEW-CHECKLIST.md` — final reviewer checklist.
 - `templates/HANDOFF-BUNDLE.md` — one-file reviewer-ready handoff packet.
 - `samples/fictional-agent-handoff.md` — fictional sample handoff for a toy bugfix.
+- `samples/fictional-blocked-handoff.md` — fictional blocked handoff showing approval limits and skipped verification.
 - `docs/service-note.md` — local product/service positioning note for later validation.
 - `docs/review-packet.md` — local review packet with go/no-go criteria and approval-gated next steps.
 - `scripts/validate.js` — validates required files and handoff guardrail phrases.

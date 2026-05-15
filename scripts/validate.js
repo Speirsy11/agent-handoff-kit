@@ -11,6 +11,7 @@ const requiredFiles = [
   'templates/REVIEW-CHECKLIST.md',
   'templates/HANDOFF-BUNDLE.md',
   'samples/fictional-agent-handoff.md',
+  'samples/fictional-blocked-handoff.md',
   'docs/service-note.md',
   'docs/review-packet.md',
   'package.json',
@@ -31,6 +32,10 @@ const requiredPhrases = [
   'Approval gates',
   'Go / no-go criteria',
   'Choose exactly one later',
+  '[blocked]',
+  'not run',
+  'No approval for production config',
+  'Skipped verification is explained',
 ];
 
 let corpus = '';

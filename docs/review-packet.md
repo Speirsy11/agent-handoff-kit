@@ -20,8 +20,9 @@ Current status:
 2. Review `templates/TASK.md`, `templates/STATE.md`, and `templates/EVIDENCE.md` as the core handoff flow.
 3. Review `templates/HANDOFF-BUNDLE.md` as the one-file reviewer packet.
 4. Read `samples/fictional-agent-handoff.md` to see a toy completed handoff.
-5. Read `docs/service-note.md` for possible later validation/offer shape.
-6. Run `npm run check`.
+5. Read `samples/fictional-blocked-handoff.md` to see how blockers and skipped verification should be handled.
+6. Read `docs/service-note.md` for possible later validation/offer shape.
+7. Run `npm run check`.
 
 ## Go / no-go criteria
 
@@ -36,7 +37,7 @@ Current status:
 
 - The value depends on accessing private repos before approval.
 - The handoff still requires reading full chat transcripts.
-- Verification evidence remains vague or optional.
+- Verification evidence remains vague, optional, or skipped without explanation.
 - The template encourages agents to claim completion without tests or review.
 
 ## One approval-gated next step options
